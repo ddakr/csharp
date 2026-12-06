@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="../ABCD/ABCD.csproj" />
+  <Project Path="../hdg/Heslo/Heslo.csproj" />
+  <Project Path="../PraceSDaty/PraceSDaty/PraceSDaty.csproj" />
+  <Project Path="../PraceSeSoubory/PraceSeSoubory.csproj" />
+  <Project Path="../PráceSjasonem/PráceSjasonem.csproj" />
+  <Project Path="../Sklad/Sklad.csproj" />
+  <Project Path="../SofistikovanyUkolnicek/SofistikovanyUkolnicek/SofistikovanyUkolnicek.csproj" />
+  <Project Path="../SOFukolnicek/SOFukolnicek.csproj" />
+  <Project Path="../ukolnicekk/ukolnicekk.csproj" />
+  <Project Path="../Základy/Základy/Základy.csproj" />
+</Solution>

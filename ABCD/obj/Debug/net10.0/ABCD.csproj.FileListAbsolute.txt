@@ -1,0 +1,14 @@
+/Users/marekpacl/Desktop/csharp/ABCD/bin/Debug/net10.0/ABCD
+/Users/marekpacl/Desktop/csharp/ABCD/bin/Debug/net10.0/ABCD.deps.json
+/Users/marekpacl/Desktop/csharp/ABCD/bin/Debug/net10.0/ABCD.runtimeconfig.json
+/Users/marekpacl/Desktop/csharp/ABCD/bin/Debug/net10.0/ABCD.dll
+/Users/marekpacl/Desktop/csharp/ABCD/bin/Debug/net10.0/ABCD.pdb
+/Users/marekpacl/Desktop/csharp/ABCD/obj/Debug/net10.0/ABCD.GeneratedMSBuildEditorConfig.editorconfig
+/Users/marekpacl/Desktop/csharp/ABCD/obj/Debug/net10.0/ABCD.AssemblyInfoInputs.cache
+/Users/marekpacl/Desktop/csharp/ABCD/obj/Debug/net10.0/ABCD.AssemblyInfo.cs
+/Users/marekpacl/Desktop/csharp/ABCD/obj/Debug/net10.0/ABCD.csproj.CoreCompileInputs.cache
+/Users/marekpacl/Desktop/csharp/ABCD/obj/Debug/net10.0/ABCD.dll
+/Users/marekpacl/Desktop/csharp/ABCD/obj/Debug/net10.0/refint/ABCD.dll
+/Users/marekpacl/Desktop/csharp/ABCD/obj/Debug/net10.0/ABCD.pdb
+/Users/marekpacl/Desktop/csharp/ABCD/obj/Debug/net10.0/ABCD.genruntimeconfig.cache
+/Users/marekpacl/Desktop/csharp/ABCD/obj/Debug/net10.0/ref/ABCD.dll

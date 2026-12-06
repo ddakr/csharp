@@ -1,0 +1,14 @@
+/Users/marekpacl/Desktop/csharp/Sklad/bin/Debug/net10.0/Sklad
+/Users/marekpacl/Desktop/csharp/Sklad/bin/Debug/net10.0/Sklad.deps.json
+/Users/marekpacl/Desktop/csharp/Sklad/bin/Debug/net10.0/Sklad.runtimeconfig.json
+/Users/marekpacl/Desktop/csharp/Sklad/bin/Debug/net10.0/Sklad.dll
+/Users/marekpacl/Desktop/csharp/Sklad/bin/Debug/net10.0/Sklad.pdb
+/Users/marekpacl/Desktop/csharp/Sklad/obj/Debug/net10.0/Sklad.GeneratedMSBuildEditorConfig.editorconfig
+/Users/marekpacl/Desktop/csharp/Sklad/obj/Debug/net10.0/Sklad.AssemblyInfoInputs.cache
+/Users/marekpacl/Desktop/csharp/Sklad/obj/Debug/net10.0/Sklad.AssemblyInfo.cs
+/Users/marekpacl/Desktop/csharp/Sklad/obj/Debug/net10.0/Sklad.csproj.CoreCompileInputs.cache
+/Users/marekpacl/Desktop/csharp/Sklad/obj/Debug/net10.0/Sklad.dll
+/Users/marekpacl/Desktop/csharp/Sklad/obj/Debug/net10.0/refint/Sklad.dll
+/Users/marekpacl/Desktop/csharp/Sklad/obj/Debug/net10.0/Sklad.pdb
+/Users/marekpacl/Desktop/csharp/Sklad/obj/Debug/net10.0/Sklad.genruntimeconfig.cache
+/Users/marekpacl/Desktop/csharp/Sklad/obj/Debug/net10.0/ref/Sklad.dll

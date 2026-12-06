@@ -1,0 +1,10 @@
+/Users/marekpacl/Desktop/csharp/Základy/Základy/bin/Debug/net10.0/Základy
+/Users/marekpacl/Desktop/csharp/Základy/Základy/bin/Debug/net10.0/Základy.dll
+/Users/marekpacl/Desktop/csharp/Základy/Základy/bin/Debug/net10.0/Základy.pdb
+/Users/marekpacl/Desktop/csharp/Základy/Základy/obj/Debug/net10.0/Základy.GeneratedMSBuildEditorConfig.editorconfig
+/Users/marekpacl/Desktop/csharp/Základy/Základy/obj/Debug/net10.0/Základy.AssemblyInfoInputs.cache
+/Users/marekpacl/Desktop/csharp/Základy/Základy/obj/Debug/net10.0/Základy.AssemblyInfo.cs
+/Users/marekpacl/Desktop/csharp/Základy/Základy/obj/Debug/net10.0/Základy.csproj.CoreCompileInputs.cache
+/Users/marekpacl/Desktop/csharp/Základy/Základy/obj/Debug/net10.0/Základy.dll
+/Users/marekpacl/Desktop/csharp/Základy/Základy/obj/Debug/net10.0/refint/Základy.dll
+/Users/marekpacl/Desktop/csharp/Základy/Základy/obj/Debug/net10.0/Základy.pdb

@@ -1,0 +1,14 @@
+/Users/marekpacl/Desktop/csharp/ukolnicekk/bin/Debug/net10.0/ukolnicekk
+/Users/marekpacl/Desktop/csharp/ukolnicekk/bin/Debug/net10.0/ukolnicekk.deps.json
+/Users/marekpacl/Desktop/csharp/ukolnicekk/bin/Debug/net10.0/ukolnicekk.runtimeconfig.json
+/Users/marekpacl/Desktop/csharp/ukolnicekk/bin/Debug/net10.0/ukolnicekk.dll
+/Users/marekpacl/Desktop/csharp/ukolnicekk/bin/Debug/net10.0/ukolnicekk.pdb
+/Users/marekpacl/Desktop/csharp/ukolnicekk/obj/Debug/net10.0/ukolnicekk.GeneratedMSBuildEditorConfig.editorconfig
+/Users/marekpacl/Desktop/csharp/ukolnicekk/obj/Debug/net10.0/ukolnicekk.AssemblyInfoInputs.cache
+/Users/marekpacl/Desktop/csharp/ukolnicekk/obj/Debug/net10.0/ukolnicekk.AssemblyInfo.cs
+/Users/marekpacl/Desktop/csharp/ukolnicekk/obj/Debug/net10.0/ukolnicekk.csproj.CoreCompileInputs.cache
+/Users/marekpacl/Desktop/csharp/ukolnicekk/obj/Debug/net10.0/ukolnicekk.dll
+/Users/marekpacl/Desktop/csharp/ukolnicekk/obj/Debug/net10.0/refint/ukolnicekk.dll
+/Users/marekpacl/Desktop/csharp/ukolnicekk/obj/Debug/net10.0/ukolnicekk.pdb
+/Users/marekpacl/Desktop/csharp/ukolnicekk/obj/Debug/net10.0/ukolnicekk.genruntimeconfig.cache
+/Users/marekpacl/Desktop/csharp/ukolnicekk/obj/Debug/net10.0/ref/ukolnicekk.dll

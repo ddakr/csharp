@@ -1,0 +1,18 @@
+{
+  "Accounts": [
+    {
+      "ServiceName": "sadfbuus",
+      "Username": "dfusgdfuigs",
+      "Password": "dfgisfig",
+      "Email": "dfsg"
+    }
+  ],
+  "Cards": [
+    {
+      "JmenoMajitele": "DKDS",
+      "CisloKarty": "1234567899876543",
+      "DatumPlatnosti": "12/23",
+      "Cvv": "123"
+    }
+  ]
+}

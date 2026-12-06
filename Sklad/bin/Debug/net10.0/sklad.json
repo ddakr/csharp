@@ -1,0 +1,37 @@
+[
+  {
+    "Nazev": "Cyberpunk 2077",
+    "Cena": 999.00,
+    "Skladem": 5
+  },
+  {
+    "Nazev": "The Witcher 3: Wild Hunt",
+    "Cena": 599.00,
+    "Skladem": 12
+  },
+  {
+    "Nazev": "Elden Ring",
+    "Cena": 1299.00,
+    "Skladem": 3
+  },
+  {
+    "Nazev": "God of War: Ragnarök",
+    "Cena": 1499.00,
+    "Skladem": 0
+  },
+  {
+    "Nazev": "Minecraft",
+    "Cena": 499.00,
+    "Skladem": 20
+  },
+  {
+    "Nazev": "Red Dead Redemption 2",
+    "Cena": 799.00,
+    "Skladem": 0
+  },
+  {
+    "Nazev": "Baldur's Gate 3",
+    "Cena": 1399.00,
+    "Skladem": 7
+  }
+]

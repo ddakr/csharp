@@ -1,0 +1,14 @@
+/Users/marekpacl/Desktop/csharp/PraceSDaty/PraceSDaty/bin/Debug/net10.0/PraceSDaty
+/Users/marekpacl/Desktop/csharp/PraceSDaty/PraceSDaty/bin/Debug/net10.0/PraceSDaty.deps.json
+/Users/marekpacl/Desktop/csharp/PraceSDaty/PraceSDaty/bin/Debug/net10.0/PraceSDaty.runtimeconfig.json
+/Users/marekpacl/Desktop/csharp/PraceSDaty/PraceSDaty/bin/Debug/net10.0/PraceSDaty.dll
+/Users/marekpacl/Desktop/csharp/PraceSDaty/PraceSDaty/bin/Debug/net10.0/PraceSDaty.pdb
+/Users/marekpacl/Desktop/csharp/PraceSDaty/PraceSDaty/obj/Debug/net10.0/PraceSDaty.GeneratedMSBuildEditorConfig.editorconfig
+/Users/marekpacl/Desktop/csharp/PraceSDaty/PraceSDaty/obj/Debug/net10.0/PraceSDaty.AssemblyInfoInputs.cache
+/Users/marekpacl/Desktop/csharp/PraceSDaty/PraceSDaty/obj/Debug/net10.0/PraceSDaty.AssemblyInfo.cs
+/Users/marekpacl/Desktop/csharp/PraceSDaty/PraceSDaty/obj/Debug/net10.0/PraceSDaty.csproj.CoreCompileInputs.cache
+/Users/marekpacl/Desktop/csharp/PraceSDaty/PraceSDaty/obj/Debug/net10.0/PraceSDaty.dll
+/Users/marekpacl/Desktop/csharp/PraceSDaty/PraceSDaty/obj/Debug/net10.0/refint/PraceSDaty.dll
+/Users/marekpacl/Desktop/csharp/PraceSDaty/PraceSDaty/obj/Debug/net10.0/PraceSDaty.pdb
+/Users/marekpacl/Desktop/csharp/PraceSDaty/PraceSDaty/obj/Debug/net10.0/PraceSDaty.genruntimeconfig.cache
+/Users/marekpacl/Desktop/csharp/PraceSDaty/PraceSDaty/obj/Debug/net10.0/ref/PraceSDaty.dll
