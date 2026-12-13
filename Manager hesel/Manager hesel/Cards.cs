@@ -40,7 +40,9 @@ namespace manažer_hesel
                 Console.ResetColor();
 
                 Console.Write("\n  Vyberte možnost: ");
-
+                /// <summary>
+                /// Cyklus switch, pomocí kterého vybírame možnosti karet.
+                /// </summary>
                 switch (Console.ReadKey(true).Key)
                 {
                     case ConsoleKey.D1:
@@ -70,68 +72,86 @@ namespace manažer_hesel
                     case ConsoleKey.NumPad0:
                         Environment.Exit(0);
                         break;
-                        default:
-                            break;
-                    }
+                    default:
+                        break;
                 }
             }
+        }
 
-            private static void VypisPolozku(string klavesa, string text, ConsoleColor barva)
-            {
-                Console.ForegroundColor = ConsoleColor.Red;
-                Console.Write(" ║ ");
-                Console.ForegroundColor = barva;
-                Console.Write($"[{klavesa}] ");
-                Console.ResetColor();
-                Console.Write(text.PadRight(27));
-                Console.ForegroundColor = ConsoleColor.Red;
-                Console.WriteLine("║");
-                Console.ResetColor();
-            }
+        /// <summary>
+        /// Metoda vytvořená AI, pro pomoc designu v menu 
+        /// </summary>
+        private static void VypisPolozku(string klavesa, string text, ConsoleColor barva)
+        {
+            Console.ForegroundColor = ConsoleColor.Red;
+            Console.Write(" ║ ");
+            Console.ForegroundColor = barva;
+            Console.Write($"[{klavesa}] ");
+            Console.ResetColor();
+            Console.Write(text.PadRight(27));
+            Console.ForegroundColor = ConsoleColor.Red;
+            Console.WriteLine("║");
+            Console.ResetColor();
+        }
+
+        /// <summary>
+        /// Pomocná metoda pro vykreslení položky v menu úpravy karty
+        /// </summary>
+        private static void VypisPolozkuUpravy(string klavesa, string text, ConsoleColor barva)
+        {
+            Console.ForegroundColor = ConsoleColor.Red;
+            Console.Write(" ║ ");
+            Console.ForegroundColor = barva;
+            Console.Write($"[{klavesa}] ");
+            Console.ResetColor();
+            Console.Write(text.PadRight(34));
+            Console.ForegroundColor = ConsoleColor.Red;
+            Console.WriteLine("║");
+            Console.ResetColor();
+        }
+
+        /// <summary>
+        /// Seznam karet a údaje jedné karty
+        /// </summary>
+        public static List<Cards> seznamKaret = AccountStorage.LoadCards();
+        public string CisloKarty { get; set; }
+        public string JmenoMajitele { get; set; }
+        public string DatumPlat1 { get; set; }
+        public string DatumPlat2 { get; set; }
+        public string Cvv { get; set; }
 
         /// <summary>
         /// přidání karty 
         /// </summary>
-            public static List<Cards> seznamKaret = AccountStorage.LoadCards();
-            public string CisloKarty { get; set; }
-            public string JmenoMajitele { get; set; }
-            public string DatumPlat1 { get; set; }
-            public string DatumPlat2 { get; set; }
-            public string Cvv { get; set; }
-        public static void addCard() 
+        public static void addCard()
         {
             /// <summary>
-            /// Proměnné 
+            /// datum splatnosti1 tvori cislo pred lomitkem a datum splatnosti2 tvori cislo za lomitkem
             /// </summary>
-           /// <summary>
-           /// datum splatnosti1 tvori cislo pred lomitkem a datum splatnosti2 tvori cislo za lomitkem
-           /// </summary>
-           string jmenoMajitele = null;
-           string cisloKarty = null;
-           string datumPlat1 = null;
-           string datumPlat2 = null;
-           string cvv = null;
+            string jmenoMajitele = null;
+            string cisloKarty = null;
+            string datumPlat1 = null;
+            string datumPlat2 = null;
+            string cvv = null;
 
             /// <summary>
-            /// kontrola jména držitele karty 
+            /// kontroly vstupu, všechny fungujou stejně přes cyklus while, který nepustí uživatele dál dokud nezadá potřebný vstup
             /// </summary>
-           while(string.IsNullOrWhiteSpace(jmenoMajitele))
+            while (string.IsNullOrWhiteSpace(jmenoMajitele))
             {
-              Console.WriteLine("Vypiš jméno držitele karty:");
-              jmenoMajitele = Console.ReadLine();
-
+                Console.WriteLine("Vypiš jméno držitele karty:");
+                jmenoMajitele = Console.ReadLine();
             }
-           while(cisloKarty == null)
+            while (cisloKarty == null)
             {
                 Console.WriteLine("Vypište čislo karty (16 místné):");
                 string cislo = Console.ReadLine();
 
-                if(cislo.Length == 16 && cislo.All(char.IsDigit))
+                if (cislo.Length == 16 && cislo.All(char.IsDigit))
                 {
                     cisloKarty = cislo;
                 }
-
-            } 
+            }
             while (datumPlat1 == null)
             {
                 Console.WriteLine("Vypište první 2 číslice před lomítkem:");
@@ -164,6 +184,7 @@ namespace manažer_hesel
             }
             Console.ForegroundColor = ConsoleColor.Magenta;
             Console.WriteLine("Úspěšně jste zadali všechny potřebné údaje");
+            Console.ResetColor();
 
             // vytvorí prázdný objekt 
             Cards novaKarta = new Cards();
@@ -174,64 +195,79 @@ namespace manažer_hesel
             novaKarta.DatumPlat2 = datumPlat2;
             novaKarta.Cvv = cvv;
             // vytvori objekt ktery se pak ulozi do seznamu 
-            seznamKaret.Add(novaKarta);  
-            AccountStorage.SaveCards(seznamKaret);           
+            seznamKaret.Add(novaKarta);
+            /// <summary>
+            /// uloží karty do souboru 
+            /// </summary>
+            AccountStorage.SaveCards(seznamKaret);
             Console.ReadKey();
         }
+
         /// <summary>
-        /// zobrazit karty
+        /// zobrazit karty pomocí cyklu for each
         /// </summary>
         public static void showCards()
         {
-            foreach(Cards Karta in seznamKaret)
+            foreach (Cards Karta in seznamKaret)
             {
-                Console.WriteLine($"Jméno držitele karty:{Karta.JmenoMajitele},Číslo karty:{Karta.CisloKarty},Datum splatnosti:{Karta.DatumPlat1}/{Karta.DatumPlat2},Cvv:{Karta.Cvv}\n");   
+                Console.WriteLine($"Jméno držitele karty:{Karta.JmenoMajitele},Číslo karty:{Karta.CisloKarty},Datum splatnosti:{Karta.DatumPlat1}/{Karta.DatumPlat2},Cvv:{Karta.Cvv}\n");
             }
             Console.ReadKey();
-            
         }
 
+        /// <summary>
+        /// Metoda pro vymazání karet
+        /// </summary>
         public static void deleteCards()
         {
+            /// <summary>
+            /// Povolá metodu pro načtení karet 
+            /// </summary>
             showCards();
-
+            /// <summary>
+            /// Uživatel zadá vstup existujícího jména držitele karty a pomocí vstupu se pak spustí cyklus foreach, který vybere správnou kartu a pokud nenalezl uživatele vypíše chybovou hlášku 
+            /// </summary>
             Console.WriteLine("Vypište název držitele u kterého chcete smazat kartu");
             string drzitel = Console.ReadLine();
             Cards nalezena = null;
-            foreach(Cards Karta in seznamKaret)
+            foreach (Cards Karta in seznamKaret)
             {
-                if(Karta.JmenoMajitele == drzitel)
+                if (Karta.JmenoMajitele == drzitel)
                 {
-                    nalezena =  Karta;
+                    nalezena = Karta;
                 }
             }
-            if(nalezena != null)
+            if (nalezena != null)
             {
                 seznamKaret.Remove(nalezena);
-                AccountStorage.SaveCards(seznamKaret);  
+                AccountStorage.SaveCards(seznamKaret);
                 Console.ForegroundColor = ConsoleColor.Magenta;
                 Console.WriteLine("Karta byla úspěšně vymazána");
             }
             else
-            {   
+            {
                 Console.ForegroundColor = ConsoleColor.Red;
                 Console.WriteLine("Držitel s tímto názvem nebyl nalezen");
             }
+            Console.ResetColor();
 
             Console.ReadKey();
         }
 
+        /// <summary>
+        /// metoda pro editaci karet, začátek funguje stejně jako u delete, ale po zadání uživatele se vykreslí menu a pomocí switch cyklu se vybírají možnsti podle toho co chci upravit, následující proměnny mají logiku vnitřích funkcí které se volají pouze v daných možnostech 
+        /// </summary>
         public static void editCards()
         {
             showCards();
 
             Console.WriteLine("Vypište jméno držitele, kterého chcete upravit:");
-            string vstup = Console.ReadLine();
+            string hledaneJmeno = Console.ReadLine();
 
             Cards nalezena = null;
             foreach (Cards karta in seznamKaret)
             {
-                if (karta.JmenoMajitele == vstup)
+                if (karta.JmenoMajitele == hledaneJmeno)
                 {
                     nalezena = karta;
                 }
@@ -244,22 +280,31 @@ namespace manažer_hesel
                 return;
             }
 
-            Console.WriteLine("Vyberte možnost podle toho co chcete změnit");
             /// <summary> 
             /// Menu pro výpis
-            /// </summar>
-            Console.ForegroundColor = ConsoleColor.DarkBlue;
-            Console.WriteLine("Stiskněte 0 pro změnu jména držitele karty");
-            Console.ForegroundColor = ConsoleColor.DarkGreen;
-            Console.WriteLine("Stiskněte 1 pro změnu čísla karty");
-            Console.ForegroundColor = ConsoleColor.DarkCyan;
-            Console.WriteLine("Stiskněte 2 pro změnu čísla splatnosti před lomítkem(/)");
-            Console.ForegroundColor = ConsoleColor.DarkMagenta;
-            Console.WriteLine("Stiskněte 3 pro změnu čísla splatnosti po lomítku(/)");
-            Console.ForegroundColor = ConsoleColor.DarkRed;
-            Console.WriteLine("Stiskněte 4 pro změnu cvv čísla");
+            /// </summary>
+            Console.Clear();
+
+            Console.ForegroundColor = ConsoleColor.Red;
+            Console.WriteLine(" ╔════════════════════════════════════════╗");
+            Console.WriteLine(" ║              ÚPRAVA KARTY              ║");
+            Console.WriteLine(" ╠════════════════════════════════════════╣");
+            Console.ResetColor();
+
+            VypisPolozkuUpravy("0", "Jméno držitele", ConsoleColor.DarkBlue);
+            VypisPolozkuUpravy("1", "Číslo karty", ConsoleColor.Green);
+            VypisPolozkuUpravy("2", "Splatnost před lomítkem (MM)", ConsoleColor.Cyan);
+            VypisPolozkuUpravy("3", "Splatnost po lomítku (RR)", ConsoleColor.Magenta);
+            VypisPolozkuUpravy("4", "CVV", ConsoleColor.Yellow);
+
+            Console.ForegroundColor = ConsoleColor.Red;
+            Console.WriteLine(" ╚════════════════════════════════════════╝");
+            Console.ResetColor();
+
+            Console.Write("\n  Co chcete změnit: ");
+
             switch (Console.ReadKey().Key)
-            {   
+            {
                 case ConsoleKey.D0:
                 case ConsoleKey.NumPad0:
                     jmeno(nalezena);
@@ -267,7 +312,7 @@ namespace manažer_hesel
                 case ConsoleKey.D1:
                 case ConsoleKey.NumPad1:
                     cislo(nalezena);
-                     break;
+                    break;
                 case ConsoleKey.D2:
                 case ConsoleKey.NumPad2:
                     splat1(nalezena);
@@ -281,15 +326,21 @@ namespace manažer_hesel
                     Cvv(nalezena);
                     break;
             }
+            /// <summary>
+            /// Uložení do souboru 
+            /// </summary>
+            AccountStorage.SaveCards(seznamKaret);
+            Console.ReadKey();
 
-            AccountStorage.SaveCards(seznamKaret); 
-
+            /// <summary>
+            /// Funkce které se povolají při daných case 
+            /// </summary>
             void jmeno(Cards drzitel)
-            {
+            {   
                 string novejmeno = null;
                 while (string.IsNullOrWhiteSpace(novejmeno))
                 {
-                    Console.WriteLine("Zadejte nové jméno držitele");
+                    Console.WriteLine("\nZadejte nové jméno držitele");
                     novejmeno = Console.ReadLine();
                 }
                 drzitel.JmenoMajitele = novejmeno;
@@ -297,11 +348,11 @@ namespace manažer_hesel
             void cislo(Cards sestnact)
             {
                 string novecislo = null;
-                while(novecislo == null)
+                while (novecislo == null)
                 {
-                    Console.WriteLine("Napište nové 16 místné číslo");
+                    Console.WriteLine("\nNapište nové 16 místné číslo");
                     string vstup = Console.ReadLine();
-                    if(vstup.Length is 16 && vstup.All(char.IsAsciiDigit))
+                    if (vstup != null && vstup.Length is 16 && vstup.All(char.IsAsciiDigit))
                     {
                         Console.WriteLine("Číslo bylo úspěšně přidané");
                         novecislo = vstup;
@@ -312,11 +363,11 @@ namespace manažer_hesel
             void splat1(Cards splatnost)
             {
                 string novaplat = null;
-                while(novaplat == null)
+                while (novaplat == null)
                 {
-                    Console.WriteLine("Napište nové 2 místné číslo před lomítkem(/)");
+                    Console.WriteLine("\nNapište nové 2 místné číslo před lomítkem(/)");
                     string vstup = Console.ReadLine();
-                    if(vstup.Length is 2 && vstup.All(char.IsAsciiDigit))
+                    if (vstup != null && vstup.Length is 2 && vstup.All(char.IsAsciiDigit))
                     {
                         Console.WriteLine("Číslo bylo úspěšně přidané");
                         novaplat = vstup;
@@ -327,11 +378,11 @@ namespace manažer_hesel
             void splat2(Cards splatnost)
             {
                 string novaplat2 = null;
-                while(novaplat2 == null)
+                while (novaplat2 == null)
                 {
-                    Console.WriteLine("Napište nové 2 místné číslo za lomítkem(/)");
+                    Console.WriteLine("\nNapište nové 2 místné číslo za lomítkem(/)");
                     string vstup = Console.ReadLine();
-                    if(vstup.Length is 2 && vstup.All(char.IsAsciiDigit))
+                    if (vstup != null && vstup.Length is 2 && vstup.All(char.IsAsciiDigit))
                     {
                         Console.WriteLine("Číslo bylo úspěšně přidané");
                         novaplat2 = vstup;
@@ -342,11 +393,11 @@ namespace manažer_hesel
             void Cvv(Cards cisloCvv)
             {
                 string bezpecnostniCislo = null;
-                while(bezpecnostniCislo == null)
+                while (bezpecnostniCislo == null)
                 {
-                    Console.WriteLine("Napište nové 3 místné číslo");
+                    Console.WriteLine("\nNapište nové 3 místné číslo");
                     string vstup = Console.ReadLine();
-                    if(vstup.Length is 3 && vstup.All(char.IsAsciiDigit))
+                    if (vstup != null && vstup.Length is 3 && vstup.All(char.IsAsciiDigit))
                     {
                         Console.WriteLine("Číslo bylo úspěšně přidané");
                         bezpecnostniCislo = vstup;
@@ -354,7 +405,6 @@ namespace manažer_hesel
                 }
                 cisloCvv.Cvv = bezpecnostniCislo;
             }
-            
         }
     }
-}   
+}

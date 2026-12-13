@@ -1,4 +1,12 @@
 {
   "Accounts": [],
-  "Karty": []
+  "Karty": [
+    {
+      "CisloKarty": "1111111111111111",
+      "JmenoMajitele": "fdshufhds",
+      "DatumPlat1": "12",
+      "DatumPlat2": "33",
+      "Cvv": "233"
+    }
+  ]
 }
