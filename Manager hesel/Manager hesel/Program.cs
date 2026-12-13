@@ -7,12 +7,11 @@ namespace manažer_hesel
     internal class Program
     {
         private static User user;
-        private static List<Card> karty;
 
         static void Main(string[] args)
         {
             userLogin();
-            karty = AccountStorage.LoadCards();
+            
             user = new User();
 
             while (true)
@@ -113,8 +112,7 @@ namespace manažer_hesel
                 case ConsoleKey.D5:
                 case ConsoleKey.NumPad5:
                     Console.Clear();
-                    karty.Add(Cards.addCard());
-                    AccountStorage.SaveCards(karty);
+                    Cards.drawMenuCards(user);
                 break;
 
                 case ConsoleKey.D0:

@@ -12,3 +12,4 @@
 /Users/marekpacl/Desktop/csharp/Manager hesel/Manager hesel/obj/Debug/net10.0/Manager hesel.pdb
 /Users/marekpacl/Desktop/csharp/Manager hesel/Manager hesel/obj/Debug/net10.0/Manager hesel.genruntimeconfig.cache
 /Users/marekpacl/Desktop/csharp/Manager hesel/Manager hesel/obj/Debug/net10.0/ref/Manager hesel.dll
+/Users/marekpacl/Desktop/csharp/Manager hesel/Manager hesel/obj/Debug/net10.0/Manager hesel.sourcelink.json

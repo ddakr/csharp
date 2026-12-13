@@ -66,19 +66,16 @@ namespace manažer_hesel
         /// <summary>
         /// Uloží seznam karet. Účty v souboru zůstanou beze změny.
         /// </summary>
-        public static void SaveCards(List<Card> cards)
+        public static void SaveCards(List<Cards> karty)
         {
             DataStore store = Load();
-            store.Cards = cards;
+            store.Karty = karty;
             Save(store);
         }
 
-        /// <summary>
-        /// Načte seznam karet. Pokud soubor neexistuje, vrátí prázdný seznam.
-        /// </summary>
-        public static List<Card> LoadCards()
+        public static List<Cards> LoadCards()
         {
-            return Load().Cards;
+            return Load().Karty;
         }
     }
 }

@@ -3,6 +3,6 @@
     internal class DataStore
     {
         public List<Account> Accounts { get; set; } = new List<Account>();
-        public List<Card> Cards { get; set; } = new List<Card>();
+        public List<Cards> Karty { get; set; } = new List<Cards>();
     }
 }
